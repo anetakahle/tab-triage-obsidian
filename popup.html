@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 13px/1.4 system-ui, sans-serif; width: 400px; margin: 0; padding: 12px; color: #1a1a1a; }
+    h1 { font-size: 14px; margin: 0 0 8px; }
+    button { font: 13px system-ui; padding: 6px 12px; border: 1px solid #bbb; border-radius: 6px; background: #f6f6f6; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: default; }
+    #status { margin: 8px 0; color: #555; min-height: 18px; }
+    #results { max-height: 400px; overflow: auto; margin-top: 8px; }
+    .row { border-top: 1px solid #eee; padding: 8px 0; display: grid; grid-template-columns: 116px 1fr; gap: 4px 8px; align-items: start; }
+    .row select { grid-row: 1 / 4; align-self: center; }
+    .t { font-weight: 600; }
+    .u { color: #777; font-size: 11px; word-break: break-all; }
+    .s { color: #444; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Tab Triage → Obsidian</h1>
+  <button id="scan">Scan tabs</button>
+  <button id="apply" disabled>Apply</button>
+  <div id="status"></div>
+  <div id="results"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Triage → Obsidian",
+  "version": "0.1.0",
+  "description": "Scan all open tabs, let AI decide keep/save/close, write keepers to Obsidian, group the rest.",
+  "permissions": ["tabs", "scripting", "tabGroups"],
+  "host_permissions": ["<all_urls>", "http://127.0.0.1:8000/*"],
+  "action": { "default_popup": "popup.html" }
+}
